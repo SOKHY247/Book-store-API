@@ -1,0 +1,401 @@
+{
+    "products ": [
+        
+  {
+    "id": 1,
+    "name": "The book Ikigai",
+    "category": "Tops",
+    "size": [
+      "20",
+      "20",
+      "5",
+      "4"
+    ],
+   
+    "price": 7.99,
+    "image": "https://i.pinimg.com/736x/01/e0/d8/01e0d8e0951538343c48ebda379ccefe.jpg"
+  },
+ {
+    "id": 2,
+    "name": "Follow your heart",
+    "category": "popular",
+    "size": [
+      "20",
+      "20",
+      "5",
+      "4"
+    ],
+   
+    "price": 18.09,
+    "image": "https://www.bookmarked.id/cdn/shop/files/FollowYourHeartNEW_1024x.jpg?v=1718024604"
+  },
+  {
+    "id": 3,
+    "name": "The Miracle Morning",
+    "category": "Bottoms",
+    "size": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "price": 10.50,
+    "image": "https://indiebusinessnetwork.com/wp-content/uploads/2020/12/IBB-1-2021-miracle-morning.jpg"
+  },
+{
+    "id": 4,
+    "name": "Mindset",
+    "category": "Tops",
+    "size": [
+      "20",
+      "8",
+      "5",
+      "4"
+    ],
+   
+    "price": 12.50,
+    "image": "https://static.wixstatic.com/media/2d0426_633ff342983d432bb09525525cbfc7d9~mv2.jpg/v1/fill/w_568,h_568,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/2d0426_633ff342983d432bb09525525cbfc7d9~mv2.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Who's your room",
+    "category": "Accessories",
+    "size": [
+      "Greate"
+    ],
+    "price": 5.47,
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9c/b0/92/9cb092a5-fa34-dcbb-716e-2e6f2a333222/rm_image.jpg/1200x900wf.jpg"
+  },
+ {
+    "id": 6,
+    "name": "How to Stop worrying and start living",
+    "category": "Tops",
+    "size": [
+      "20",
+      "5",
+      "5",
+      "4"
+    ],
+   
+    "price": 10.90,
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/df/a6/a9/dfa6a906-f690-9619-c29d-a746a0710ecc/9781451621723.jpg/1200x900wz.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Rich dad and poor dad",
+    "category": " the best book ",
+    "size": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "price": 13.50,
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Publication2/v4/db/fa/f8/dbfaf8df-3a6c-a99a-7169-7c912b775cf0/9781612680187-frontcover.jpg/1200x630wz.png"
+  },
+  {
+    "id": 8,
+    "name": "The Power of low",
+    "category": "popular",
+    "size": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "price": 5.99,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2Pav7fX4GDJnmU_6wVlTvi4iuOlIIWaBsruiQDGyfyrBLFkIce8zQ4mOx9P6GcyIstu4&usqp=CAU"
+  },
+  {
+    "id": 9,
+    "name": "Steal like an Antist",
+    "category": "Tops book",
+    "size": [
+      "20",
+      "20",
+      "5",
+      "4"
+    ],
+   
+    "price": 11.99,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTclyN5Ad43HlpXgLHezyXn9Flxh4KtPxo0-ZTCKQFn42vTIhYeukaFBvvVtkSkN1AdbGg&usqp=CAU"
+  },
+  {
+    "id": 10,
+    "name": "Learning how learnn",
+    "category": "The book for study ",
+    "size": [
+      "20",
+      "20",
+      "5",
+      "4"
+    ],
+   
+    "price": 8.55,
+    "image": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full//catalog-image/94/MTA-143552272/bentang_pustaka_buku_learning_how_to_learn_-_barbara-_ph-d_full01_k6vaqaav.jpg"
+  },
+  {
+    "id": 11,
+    "name": "How to stop worry and start living ",
+    "category": "Tops book",
+    "size": [
+      "20",
+      "20",
+      "52",
+      "43"
+    ],
+   
+    "price": 14.45,
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/df/a6/a9/dfa6a906-f690-9619-c29d-a746a0710ecc/9781451621723.jpg/1200x900wz.jpg"
+  },
+  {
+    "id": 12,
+    "name": "The miracle morning book",
+    "category": "Tops book morning",
+    "size": [
+      "20",
+      "20",
+      "5",
+      "4"
+    ],
+   
+    "price": 11.99,
+    "image": "https://indiebusinessnetwork.com/wp-content/uploads/2020/12/IBB-1-2021-miracle-morning.jpg"
+  }
+  
+    ],
+
+
+    "coding": [
+  {
+    "id": 1,
+    "name": "Python",
+    "category": "Tops",
+    "size": [
+      "20",
+      "20",
+      "5",
+      "4"
+    ],
+   
+    "price": 7.96,
+    "image": "https://images.booksense.com/images/848/147/9781393147848.jpg"
+  },
+ {
+    "id": 2,
+    "name": "Java",
+    "category": "popular code",
+    "size": [
+      "20",
+      "20",
+      "5",
+      "4"
+    ],
+   
+    "price": 16.09,
+    "image": "https://ebooks.digitalpathsala.com/wp-content/uploads/2024/01/4-2023-24-10-04-37-54.webp"
+  },
+  {
+    "id": 3,
+    "name": "JavaScript",
+    "category": "star code",
+    "size": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "price": 30.50,
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/23/f9/a2/23f9a214-b7d5-9256-290f-537d636fe1c0/9781119906858.jpg/1200x900wz.jpg"
+  },
+{
+    "id": 4,
+    "name": "React js",
+    "category": "Tops",
+    "size": [
+      "20",
+      "8",
+      "5",
+      "4"
+    ],
+   
+    "price": 22.50,
+    "image": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1602424550i/55625842.jpg"
+  },
+  {
+    "id": 5,
+    "name": "HTML",
+    "category": "modern web ",
+    "size": [
+      "Greate"
+    ],
+    "price": 15.47,
+    "image": "https://codetheweb.blog/assets/img/learn-html-book-mockup.png"
+  },
+ {
+    "id": 6,
+    "name": "CSS",
+    "category": "Tops styles",
+    "size": [
+      "20",
+      "5",
+      "5",
+      "4"
+    ],
+   
+    "price": 10.90,
+    "image": "https://images-platform.99static.com/wwkYCQ7kAYwkM-msZoBOIpY0--M=/0x0:2000x2000/500x500/top/smart/99designs-contests-attachments/97/97477/attachment_97477487"
+  },
+  {
+    "id": 7,
+    "name": "C++",
+    "category": " the best for beginner ",
+    "size": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "price": 25.50,
+    "image": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1567584499l/50180907.jpg"
+  },
+  {
+    "id": 8,
+    "name": "C#",
+    "category": "popular",
+    "size": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "price": 17.48,
+    "image": "https://www.madrasshoppe.com/27112-large_default/programming-in-c-meg-greene.jpg"
+  }
+  
+    ],
+
+
+
+    "business" : [
+   {
+    "id": 1,
+    "name": "Work the System",
+    "category": "Tops",
+    "size": [
+      "20",
+      "20",
+      "5",
+      "4"
+    ],
+   
+    "price": 17.99,
+    "image": "https://www.sweetprocess.com/wp-content/uploads/2013/09/7-Books-to-Read-If-You-Want-a-Systematized-Business-That-Runs-Without-You-3.jpg"
+  },
+ {
+    "id": 2,
+    "name": "E-Business",
+    "category": "popular",
+    "size": [
+      "20",
+      "20",
+      "5",
+      "4"
+    ],
+   
+    "price": 20.09,
+    "image": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-031-39626-7"
+  },
+  {
+    "id": 3,
+    "name": "Stock Investing Play book",
+    "category": "Create the best",
+    "size": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "price": 10.50,
+    "image": "https://images-platform.99static.com//3ehdzdF1c9wyYDG48oZXRc9AvOI=/334x66:3248x2980/fit-in/500x500/projects-files/120/12014/1201433/9b3ebcd6-c720-431f-8326-d1195816a0f9.jpg"
+  },
+{
+    "id": 4,
+    "name": "Big Business",
+    "category": "Tops business",
+    "size": [
+      "20",
+      "8",
+      "5",
+      "4"
+    ],
+   
+    "price": 30.50,
+    "image": "https://cdn5.f-cdn.com/contestentries/1840252/39964678/5fa3d8364496e_thumb900.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Business Management",
+    "category": "leadership",
+    "size": [
+      "management"
+    ],
+    "price": 50.47,
+    "image": "https://images.template.net/27459/Download-Business-Management-Book-Cover-Template.jpg"
+  },
+ {
+    "id": 6,
+    "name": "Strategist",
+    "category": "Tops",
+    "size": [
+      "20",
+      "5",
+      "5",
+      "4"
+    ],
+   
+    "price": 40.90,
+    "image": "https://rhbooks.com.ng/wp-content/uploads/2023/11/9781787383883-2023-11-15T154955.083.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Indispensable",
+    "category": " the best book leader",
+    "size": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "price": 34.50,
+    "image": "https://images.squarespace-cdn.com/content/v1/6480e6c9670bc66d04b0aca6/ed8a39bd-7140-4e4a-8ef7-49b0b6de3fd0/Indispensable_HC_wSpine.jpg"
+  },
+  {
+    "id": 8,
+    "name": "The grow leader",
+    "category": "popular",
+    "size": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "price": 45.89,
+    "image": "https://lirp.cdn-website.com/aaffa3c3/dms3rep/multi/opt/Workbook_Sample-640w.jpg"
+  }
+  
+  
+    ]
+}

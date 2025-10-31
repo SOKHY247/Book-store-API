@@ -1,0 +1,21 @@
+{
+  "name": "book-store-api",
+  "version": "1.0.0",
+  "description": "A simple JSON-based API for the ICT Book Store project.",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "npx nodemon app.js",
+    "server": "npx json-server --watch db.json --port 5000"
+  },
+  "keywords": ["books", "api", "json-server", "nodejs"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "json-server": "^0.17.1",
+    "nodemon": "^3.1.10"
+  }
+}
