@@ -165,14 +165,9 @@
    
     "price": 11.99,
     "image": "https://indiebusinessnetwork.com/wp-content/uploads/2020/12/IBB-1-2021-miracle-morning.jpg"
-  }
-  
-    ],
-
-
-    "coding": [
-  {
-    "id": 1,
+  },
+   {
+    "id": 13,
     "name": "Python",
     "category": "Tops",
     "size": [
@@ -186,7 +181,7 @@
     "image": "https://images.booksense.com/images/848/147/9781393147848.jpg"
   },
  {
-    "id": 2,
+    "id": 14,
     "name": "Java",
     "category": "popular code",
     "size": [
@@ -200,21 +195,7 @@
     "image": "https://ebooks.digitalpathsala.com/wp-content/uploads/2024/01/4-2023-24-10-04-37-54.webp"
   },
   {
-    "id": 3,
-    "name": "JavaScript",
-    "category": "star code",
-    "size": [
-      "28",
-      "30",
-      "32",
-      "34",
-      "36"
-    ],
-    "price": 30.50,
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/23/f9/a2/23f9a214-b7d5-9256-290f-537d636fe1c0/9781119906858.jpg/1200x900wz.jpg"
-  },
-{
-    "id": 4,
+    "id": 15,
     "name": "React js",
     "category": "Tops",
     "size": [
@@ -228,7 +209,7 @@
     "image": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1602424550i/55625842.jpg"
   },
   {
-    "id": 5,
+    "id": 16,
     "name": "HTML",
     "category": "modern web ",
     "size": [
@@ -237,57 +218,8 @@
     "price": 15.47,
     "image": "https://codetheweb.blog/assets/img/learn-html-book-mockup.png"
   },
- {
-    "id": 6,
-    "name": "CSS",
-    "category": "Tops styles",
-    "size": [
-      "20",
-      "5",
-      "5",
-      "4"
-    ],
-   
-    "price": 10.90,
-    "image": "https://images-platform.99static.com/wwkYCQ7kAYwkM-msZoBOIpY0--M=/0x0:2000x2000/500x500/top/smart/99designs-contests-attachments/97/97477/attachment_97477487"
-  },
-  {
-    "id": 7,
-    "name": "C++",
-    "category": " the best for beginner ",
-    "size": [
-      "7",
-      "8",
-      "9",
-      "10",
-      "11",
-      "12"
-    ],
-    "price": 25.50,
-    "image": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1567584499l/50180907.jpg"
-  },
-  {
-    "id": 8,
-    "name": "C#",
-    "category": "popular",
-    "size": [
-      "7",
-      "8",
-      "9",
-      "10",
-      "11"
-    ],
-    "price": 17.48,
-    "image": "https://www.madrasshoppe.com/27112-large_default/programming-in-c-meg-greene.jpg"
-  }
-  
-    ],
-
-
-
-    "business" : [
    {
-    "id": 1,
+    "id": 17,
     "name": "Work the System",
     "category": "Tops",
     "size": [
@@ -301,7 +233,7 @@
     "image": "https://www.sweetprocess.com/wp-content/uploads/2013/09/7-Books-to-Read-If-You-Want-a-Systematized-Business-That-Runs-Without-You-3.jpg"
   },
  {
-    "id": 2,
+    "id": 18,
     "name": "E-Business",
     "category": "popular",
     "size": [
@@ -315,7 +247,7 @@
     "image": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-031-39626-7"
   },
   {
-    "id": 3,
+    "id": 19,
     "name": "Stock Investing Play book",
     "category": "Create the best",
     "size": [
@@ -329,7 +261,7 @@
     "image": "https://images-platform.99static.com//3ehdzdF1c9wyYDG48oZXRc9AvOI=/334x66:3248x2980/fit-in/500x500/projects-files/120/12014/1201433/9b3ebcd6-c720-431f-8326-d1195816a0f9.jpg"
   },
 {
-    "id": 4,
+    "id": 20,
     "name": "Big Business",
     "category": "Tops business",
     "size": [
@@ -341,61 +273,7 @@
    
     "price": 30.50,
     "image": "https://cdn5.f-cdn.com/contestentries/1840252/39964678/5fa3d8364496e_thumb900.jpg"
-  },
-  {
-    "id": 5,
-    "name": "Business Management",
-    "category": "leadership",
-    "size": [
-      "management"
-    ],
-    "price": 50.47,
-    "image": "https://images.template.net/27459/Download-Business-Management-Book-Cover-Template.jpg"
-  },
- {
-    "id": 6,
-    "name": "Strategist",
-    "category": "Tops",
-    "size": [
-      "20",
-      "5",
-      "5",
-      "4"
-    ],
-   
-    "price": 40.90,
-    "image": "https://rhbooks.com.ng/wp-content/uploads/2023/11/9781787383883-2023-11-15T154955.083.jpg"
-  },
-  {
-    "id": 7,
-    "name": "Indispensable",
-    "category": " the best book leader",
-    "size": [
-      "7",
-      "8",
-      "9",
-      "10",
-      "11",
-      "12"
-    ],
-    "price": 34.50,
-    "image": "https://images.squarespace-cdn.com/content/v1/6480e6c9670bc66d04b0aca6/ed8a39bd-7140-4e4a-8ef7-49b0b6de3fd0/Indispensable_HC_wSpine.jpg"
-  },
-  {
-    "id": 8,
-    "name": "The grow leader",
-    "category": "popular",
-    "size": [
-      "7",
-      "8",
-      "9",
-      "10",
-      "11"
-    ],
-    "price": 45.89,
-    "image": "https://lirp.cdn-website.com/aaffa3c3/dms3rep/multi/opt/Workbook_Sample-640w.jpg"
   }
-  
   
     ]
 }
